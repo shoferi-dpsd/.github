@@ -2,8 +2,8 @@
 
 A driving-school booking platform for Rwanda. Students discover licensed schools, reserve lesson slots, track training progress through five practical stages, and retrieve their Irembo exam results — all from an Android app backed by a NestJS REST API.
 
-**Live API base URL:** `http://<EC2_HOST>:3000`
-**Swagger docs:** `http://<EC2_HOST>:3000/api/docs`
+**Live API base URL:** `http://ec2-52-200-114-230.compute-1.amazonaws.com/:3000`
+**Swagger docs:** `http://ec2-52-200-114-230.compute-1.amazonaws.com/:3000/api/docs`
 
 ---
 
